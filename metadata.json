@@ -1,0 +1,6 @@
+{
+  "name": "易购电子 (EasyTech)",
+  "description": "易购电子企业级电子产品零售平台，整合丰富商品库、智能AI客服与全面商家仓储管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
